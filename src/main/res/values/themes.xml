@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 老版本 Android 默认主题-->
+    <style name="Base.Theme.MyApplication" parent="Theme.AppCompat.Light">
+        <item name="colorPrimary">#009688</item>    <!-- 经典绿色标题栏 -->
+        <item name="colorPrimaryDark">#00796B</item>
+        <item name="colorAccent">#FF9800</item>
+    </style>
+
+    <style name="Theme.MyApplication" parent="Base.Theme.MyApplication" />
+
+</resources>
